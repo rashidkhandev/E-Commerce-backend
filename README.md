@@ -1,4 +1,4 @@
-# E-Commerce Backend API
+# E-Commerce-backend — Node.js & MongoDB REST API
 
 Production-oriented Node.js, Express, and MongoDB REST API powering the E-Commerce storefront with JWT cookie authentication, rate limiting, Helmet security headers, and role-based admin routes.
 
@@ -27,3 +27,6 @@ seed/           Sample data seeders
    ```bash
    npm run dev
    ```
+
+---
+Author: **Muhammad Rashid** ([@rashidkhandev](https://github.com/rashidkhandev))
